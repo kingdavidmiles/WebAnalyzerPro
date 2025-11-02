@@ -23,7 +23,7 @@ A powerful web scraper that analyzes websites using AI to generate summaries and
 
 1. Clone the repository:
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/kingdavidmiles/WebAnalyzerPro
 cd web-scraper
 ```
 
@@ -64,7 +64,7 @@ node index.js
 | `CONCURRENCY` | Number of parallel scraping threads | 3 |
 | `URLS_FILE` | Input file containing URLs | urls.txt |
 | `JSON_FILE` | Output file for results | summaries.json |
-| `HF_API_KEY` | Hugging Face API key | Required |
+| `HF_API_KEY` | Hugging Face API key or any AI Key | Required |
 
 ### AI Models
 
